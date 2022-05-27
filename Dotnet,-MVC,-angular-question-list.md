@@ -5,7 +5,7 @@ MVC:
 	How will you maintain the sessions in MVC?
 	What is the concept of routing in MVC?
 	Why are Minification and Bundling introduced in MVC?
-dot.net
+dot.net:
 	What are Access Modifiers in C#?
 	what is extention method?
 	What is the use of ‘using’ statement in C#?
